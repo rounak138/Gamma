@@ -1,0 +1,16 @@
+{
+  "name": "aarav-sharma-portfolio",
+  "version": "1.0.0",
+  "description": "Student portfolio website for GEMMA Clubs assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["portfolio", "student", "express"],
+  "author": "Aarav Sharma",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

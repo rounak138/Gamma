@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarav Sharma - Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      border-bottom: 3px solid #4f46e5;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .header h1 { font-size: 2rem; color: #4f46e5; }
+    .header p { color: #64748b; margin-top: 4px; }
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    .contact-info a { color: #4f46e5; text-decoration: none; }
+    .contact-info a:hover { text-decoration: underline; }
+    h2 {
+      font-size: 1.1rem;
+      color: #4f46e5;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 4px;
+      margin: 20px 0 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .entry { margin-bottom: 14px; }
+    .entry h3 { font-size: 1rem; }
+    .entry .meta { color: #64748b; font-size: 0.85rem; }
+    .entry p { font-size: 0.9rem; color: #475569; }
+    ul { padding-left: 20px; }
+    li { font-size: 0.9rem; color: #475569; margin-bottom: 4px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+    }
+    .skill-group h4 { font-size: 0.9rem; margin-bottom: 6px; }
+    .grades { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    .grades th, .grades td {
+      padding: 6px 12px;
+      text-align: left;
+      font-size: 0.85rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .grades th { background: #f8fafc; }
+    .print-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    @media print {
+      .print-btn { display: none; }
+      body { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-btn" onclick="window.print()">Download / Print PDF</button>
+
+  <div class="header">
+    <h1>Aarav Sharma</h1>
+    <p>Grade 8 Student | Sunrise International School</p>
+    <div class="contact-info">
+      <span>📧 aarav.sharma@example.com</span>
+      <span>📍 Mumbai, India</span>
+      <span>🎂 March 15, 2012</span>
+      <span>💻 <a href="https://github.com/rounak138" target="_blank" rel="noopener noreferrer">github.com/rounak138</a></span>
+    </div>
+  </div>
+
+  <h2>Career Objective</h2>
+  <p>Aspiring Aerospace Engineer with a passion for mathematics, coding, and scientific innovation. Seeking to leverage GEMMA Club experiences and competition achievements to pursue excellence in STEM fields.</p>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <h3>Sunrise International School</h3>
+    <p class="meta">Grade 8 | Mumbai, India | 2024 – Present</p>
+    <p>Overall Academic Percentage: <strong>92%</strong></p>
+    <table class="grades">
+      <tr><th>Subject</th><th>Grade</th></tr>
+      <tr><td>Mathematics</td><td>A+</td></tr>
+      <tr><td>Science</td><td>A</td></tr>
+      <tr><td>English</td><td>A</td></tr>
+      <tr><td>Computer Science</td><td>A+</td></tr>
+      <tr><td>Social Studies</td><td>B+</td></tr>
+    </table>
+  </div>
+
+  <h2>GEMMA Club Participation</h2>
+  <ul>
+    <li><strong>Abacus Club</strong> — 2 years, State-level finalist</li>
+    <li><strong>Mathematics Club</strong> — Olympiad preparation, peer tutoring leader</li>
+    <li><strong>Coding Club</strong> — 5 Scratch projects, coding challenges</li>
+    <li><strong>Public Speaking Club</strong> — Debate team, international finalist</li>
+    <li><strong>Science Club</strong> — Science fair projects, Young Scientist nominee</li>
+  </ul>
+
+  <h2>Competition Achievements</h2>
+  <ul>
+    <li>International Abacus Olympiad — <strong>Gold Medal</strong> (2025)</li>
+    <li>International Essay Writing Competition — <strong>Silver Medal</strong> (2025)</li>
+    <li>Young Scientist Award — <strong>Top 20 Finalist</strong> (2024)</li>
+    <li>International Student Speaker Competition — <strong>Bronze Medal</strong> (2024)</li>
+    <li>International Painting Olympics — <strong>Participation</strong> (2023)</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="entry">
+    <h3>Smart Irrigation System</h3>
+    <p>Science project using soil moisture sensors. Won School Innovation Award.</p>
+  </div>
+  <div class="entry">
+    <h3>Scratch Game: Temple Adventure</h3>
+    <p>Multi-level adventure game with scoring system and custom sprites.</p>
+  </div>
+  <div class="entry">
+    <h3>Climate Change Awareness Website</h3>
+    <p>Educational website built with HTML & CSS.</p>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h4>Academic</h4>
+      <ul>
+        <li>Mental Math</li>
+        <li>Logical Reasoning</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h4>Technical</h4>
+      <ul>
+        <li>Scratch Programming</li>
+        <li>HTML & CSS</li>
+        <li>Canva & PowerPoint</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h4>Soft Skills</h4>
+      <ul>
+        <li>Leadership</li>
+        <li>Public Speaking</li>
+        <li>Teamwork</li>
+        <li>Creativity</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Interests</h2>
+  <p>Mathematics, Coding, Robotics, Public Speaking, Chess</p>
+</body>
+</html>
